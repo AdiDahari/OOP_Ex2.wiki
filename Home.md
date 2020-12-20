@@ -20,3 +20,5 @@
 **to score as many points as possible in as few moves, the average number of moves is 10 per second.**
 ***
 ## how the game works
+![tree](https://user-images.githubusercontent.com/73888715/102721257-634e3f00-4302-11eb-81fd-26e823145032.png)
+![WhatsApp Image 2020-12-20 at 20 07 15](https://user-images.githubusercontent.com/73888715/102721297-8b3da280-4302-11eb-9deb-82aaa8e236fd.jpeg)
